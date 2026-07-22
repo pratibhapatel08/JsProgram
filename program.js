@@ -22,3 +22,4 @@ const products = [
     console.log(expensive)
 
 // array.filter(item => condition)
+
